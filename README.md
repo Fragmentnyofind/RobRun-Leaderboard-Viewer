@@ -1,11 +1,11 @@
 # RobRun Leaderboard Viewer
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/STATUS-VERIFIED-0d9488?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/CONFIGS-PRESETS-b45309?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-0d9488?style=for-the-badge&logo=checkmarx&logoColor=white&labelColor=161b22" alt="STATUS"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-b45309?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/EDITION-STANDARD-0284c7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/HOTKEYS-SHORTCUTS-0369a1?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-0284c7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=161b22" alt="EDITION"></a> <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-0369a1?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=161b22" alt="HOTKEYS"></a>
 </div>
 
 Welcome to **RobRun Leaderboard Viewer**, a lightweight, cross‑platform desktop application that lets you monitor and explore the live leaderboards of the popular *RobRun* racing game. Designed with both casual fans and competitive analysts in mind, this tool fetches real‑time data from the official RobRun API, presents it in a clear, sortable table, and offers a handful of visual enhancements to help you spot trends, compare players, and keep track of your own progress. The project is open‑source, fully documented, and extensible – feel free to fork, contribute, or adapt it to your own workflow.
